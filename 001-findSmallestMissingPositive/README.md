@@ -20,3 +20,16 @@ Start with [3, 4, -1, 1]
 
 Scan from index 0:
 index 0 has 1 (correct), index 1 has -1 (not 2) ⇒ missing positive is 2
+
+**Input Format**
+An integer n on the first line, where 0 ≤ n ≤ 1000.
+The next n lines contains an integer representing orderNumbers[i].
+
+**Constraints**
+0 <= orderNumbers.length <= 1000
+-10^9 <= orderNumbers[i] <= 10^9 for all 0 <= i < orderNumbers.length
+Duplicates are allowed in orderNumbers
+Negative numbers and zero are allowed in orderNumbers
+
+**Output Format**
+A single integer denoting the smallest positive order number (≥1) that does not appear in the input array.

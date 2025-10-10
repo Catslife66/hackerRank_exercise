@@ -1,5 +1,3 @@
-
-
 public class Main {
     public static int firstMissingPositive(int[] nums) {
         int n = nums.length;
